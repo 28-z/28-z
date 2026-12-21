@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="264" viewBox="0 0 440 264" role="img" aria-label="满分黑屏、干等90分钟，这轮模型实测筛出了真正能直接用的那几个 · 小8style · 阅读微信原文 ↗">
+<title>满分黑屏、干等90分钟，这轮模型实测筛出了真正能直接用的那几个 · 小8style · 阅读微信原文 ↗</title>
+<style>
+:root{color:#191d25;--paper:#fff;--muted:#555e6c;--line:#a0abba;--accent:#0a7958}
+@media(prefers-color-scheme:dark){:root{color:#f0f2f6;--paper:#0d1117;--muted:#bbc4d0;--line:#778596;--accent:#55d7a0}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.muted{fill:var(--muted)}.green{fill:var(--accent)}
+</style>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".86" fill="currentColor" opacity=".1"/></pattern></defs>
+<rect width="440" height="264" fill="var(--paper)"/>
+<rect width="440" height="264" fill="url(#dots)"/>
+<g fill="none" stroke="var(--line)">
+<rect x="9" y="9" width="422" height="246" rx="26" opacity=".72"/>
+<rect x="17" y="17" width="406" height="230" rx="15" opacity=".55"/>
+<path d="M28 0V264 M412 0V264" stroke-dasharray="3 5" opacity=".44"/>
+</g><g fill="currentColor">
+<g transform="translate(28 34)" fill="none" stroke="var(--accent)" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 1h11l6 6v15H3Z M14 1v6h6 M7 11h9 M7 16h6"/></g>
+<text x="60" y="51" font-weight="600" font-size="18" class="green" text-anchor="start">公众号文章</text>
+<text x="168" y="51" font-weight="500" font-size="16" class="muted" text-anchor="start">小8style</text>
+<text x="412" y="51" font-weight="450" font-size="16" class="muted" text-anchor="end">2026.12.08</text>
+<text x="28" y="91" font-weight="650" font-size="22" class="" text-anchor="start">满分黑屏、干等90分钟，</text>
+<text x="28" y="123" font-weight="650" font-size="22" class="" text-anchor="start">这轮模型实测筛出了</text>
+<text x="28" y="155" font-weight="650" font-size="22" class="" text-anchor="start">真正能直接用的那几个</text>
+<text x="28" y="191" font-weight="400" font-size="17" class="muted" text-anchor="start">文案、SVG 动画、交互网页，哪家一次做对？</text>
+<text x="28" y="228" font-weight="600" font-size="18" class="green" text-anchor="start">阅读原文 ↗</text>
+</g></svg>
