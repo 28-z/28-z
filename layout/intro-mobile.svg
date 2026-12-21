@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="298" viewBox="0 0 440 298" role="img" aria-label="云帆 Work · 家装团队的 AI 工作助手　我为家装团队做了一个 Agent，把业绩查询、客户跟进和任务协作放在同一个工作台里。　在线体验云帆 Work ↗　打开登录页，展开「查看模拟工号与密码」，选择一个岗位登录。">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="266" viewBox="0 32 440 266" role="img" aria-label="云帆 Work · 家装团队的 AI 工作助手　我为家装团队做了一个 Agent，把业绩查询、客户跟进和任务协作放在同一个工作台里。　在线体验云帆 Work ↗　打开登录页，展开「查看模拟工号与密码」，选择一个岗位登录。">
 <title>云帆 Work · 家装团队的 AI 工作助手　我为家装团队做了一个 Agent，把业绩查询、客户跟进和任务协作放在同一个工作台里。　在线体验云帆 Work ↗　打开登录页，展开「查看模拟工号与密码」，选择一个岗位登录。</title>
 <style>
 :root{color:#191d25;--paper:#fff;--secondary:#555e6c;--rule:#a0abba;--button:#191d25;--contrast:#fff}
@@ -14,8 +14,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI","P
 <rect width="440" height="662" fill="var(--paper)"/>
 <rect width="440" height="662" fill="url(#points)"/>
 <g fill="none" stroke="var(--rule)">
- <rect x="9" y="9" width="422" height="644" rx="26" opacity=".72"/>
- <rect x="17" y="17" width="406" height="628" rx="15" opacity=".55"/>
+ <path d="M9 0V298 M431 0V298" opacity=".72"/>
+ <path d="M17 0V298 M423 0V298" opacity=".55"/>
 </g>
 <path class="rail" d="M28 0V662 M412 0V662"/>
 <g fill="currentColor">

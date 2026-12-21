@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="144" viewBox="0 0 1024 144" role="img" aria-label="赵佳宜 · AI 产品经理 · 访问个人网站 ↗">
+<title>赵佳宜 · AI 产品经理 · 访问个人网站 ↗</title>
+<style>
+:root{color:#191d25;--paper:#fff;--secondary:#555e6c;--rule:#a0abba;--button:#191d25;--contrast:#fff}
+@media(prefers-color-scheme:dark){:root{color:#f0f2f6;--paper:#0d1117;--secondary:#bbc4d0;--rule:#778596;--button:#f1f4fa;--contrast:#0d1117}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.sub{fill:var(--secondary)}.cta{fill:var(--contrast)}
+.rail{fill:none;stroke:var(--rule);stroke-width:1;stroke-dasharray:3 5;opacity:.55}
+</style>
+<defs>
+ <pattern id="points" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".86" fill="currentColor" opacity=".1"/></pattern>
+</defs>
+<rect width="1024" height="929" fill="var(--paper)"/>
+<rect width="1024" height="929" fill="url(#points)"/>
+<g fill="none" stroke="var(--rule)">
+ <rect x="28" y="28" width="968" height="873" rx="26" opacity=".72"/>
+ <rect x="44" y="44" width="936" height="841" rx="15" opacity=".55"/>
+</g>
+<path class="rail" d="M80 0V929 M944 0V929"/>
+<g fill="currentColor">
+ <text x="80" y="104" font-weight="650" font-size="32">赵佳宜</text>
+ <path d="M194 81v26" stroke="var(--rule)" opacity=".65"/>
+ <text x="211" y="102" class="sub" font-size="23">AI 产品经理</text>
+ <g transform="translate(795 94) scale(1)" fill="none" stroke="currentColor" stroke-width="1.8">
+  <circle r="11"/><ellipse rx="4.8" ry="11"/><path d="M-11 0H11"/>
+ </g>
+ <text x="911" y="102" text-anchor="end" font-size="23" font-weight="550">个人网站</text>
+ <g transform="translate(924 84) scale(1)" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M1 19L19 1M3 1H19V17"/>
+ </g>
+</g>
+<path d="M44 143.5H980" stroke="var(--rule)" opacity=".45"/>
+</svg>
