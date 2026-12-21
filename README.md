@@ -1,0 +1,9 @@
+## 云帆 Work · 家装团队的 AI 工作助手
+
+我为家装团队做了一个 Agent，把业绩查询、客户跟进和任务协作放在同一个工作台里。
+
+**[在线体验云帆 Work ↗](https://yunfan-work-agent.app.workbuddy.host/?sharecode=2HILRMN7WC)**　打开登录页，展开「查看模拟工号与密码」，选择一个岗位登录。
+
+[![云帆 Work 工作台预览，点击进入在线体验](./yunfan.webp)](https://yunfan-work-agent.app.workbuddy.host/?sharecode=2HILRMN7WC)
+
+可以先用老板账号问一句「本月签约额是多少？」工作台查询使用模拟数据，无需接入模型。
