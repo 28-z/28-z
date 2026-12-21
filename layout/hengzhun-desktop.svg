@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="151" viewBox="0 0 1024 151" role="img" aria-label="衡准 · Agent 评测工作台。查看每次工具调用和判分依据，逐步定位失败原因。在线体验衡准 ↗">
+<title>衡准 · Agent 评测工作台。查看每次工具调用和判分依据，逐步定位失败原因。在线体验衡准 ↗</title>
+<style>
+:root{color:#191d25;--paper:#fff;--secondary:#555e6c;--rule:#a0abba;--button:#191d25;--contrast:#fff}
+@media(prefers-color-scheme:dark){:root{color:#f0f2f6;--paper:#0d1117;--secondary:#bbc4d0;--rule:#778596;--button:#f1f4fa;--contrast:#0d1117}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.sub{fill:var(--secondary)}.cta{fill:var(--contrast)}
+.rail{fill:none;stroke:var(--rule);stroke-width:1;stroke-dasharray:3 5;opacity:.55}
+</style>
+<defs>
+ <pattern id="points" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".86" fill="currentColor" opacity=".1"/></pattern>
+</defs>
+<rect width="1024" height="929" fill="var(--paper)"/>
+<rect width="1024" height="929" fill="url(#points)"/>
+<g fill="none" stroke="var(--rule)">
+ <path d="M28 0V285 M996 0V285" opacity=".72"/>
+ <path d="M44 0V285 M980 0V285" opacity=".55"/>
+</g>
+<path class="rail" d="M80 0V929 M944 0V929"/>
+<g fill="currentColor">
+<path class="rail" d="M0 28H1024 M0 74H1024"/>
+<g transform="translate(80 28) scale(1)">
+ <rect x="1" y="2" width="42" height="42" rx="12" fill="#087f76"/>
+ <path d="M10 23L18 31L34 14" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="139" y="68" font-size="46" font-weight="680" class="" text-anchor="start">衡准</text>
+<text x="258" y="62" font-size="26" font-weight="450" class="sub" text-anchor="start">· Agent 评测工作台</text>
+<rect x="745" y="29" width="199" height="44" rx="22" fill="var(--button)"/><text x="844" y="58" font-size="19" font-weight="540" class="cta" text-anchor="middle">在线体验衡准 ↗</text>
+<text x="80" y="117" font-size="21" font-weight="450" class="sub" text-anchor="start">从会议助手的模拟回答出发，逐步查看工具调用、失败原因和判分依据。</text>
+
+</g>
+<path d="M44 150.5H980" stroke="var(--rule)" opacity=".47"/>
+</svg>

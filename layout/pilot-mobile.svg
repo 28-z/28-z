@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="94" viewBox="0 0 440 94" role="img" aria-label="点餐助手评测案例 · 4 组模型，20 道题。查看逐题对照与复测方案 ↗">
+<title>点餐助手评测案例 · 4 组模型，20 道题。查看逐题对照与复测方案 ↗</title>
+<style>
+:root{color:#191d25;--paper:#fff;--secondary:#555e6c;--rule:#a0abba;--button:#191d25;--contrast:#fff}
+@media(prefers-color-scheme:dark){:root{color:#f0f2f6;--paper:#0d1117;--secondary:#bbc4d0;--rule:#778596;--button:#f1f4fa;--contrast:#0d1117}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.sub{fill:var(--secondary)}.cta{fill:var(--contrast)}
+.rail{fill:none;stroke:var(--rule);stroke-width:1;stroke-dasharray:3 5;opacity:.55}
+</style>
+<defs>
+ <pattern id="points" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".86" fill="currentColor" opacity=".1"/></pattern>
+</defs>
+<rect width="440" height="662" fill="var(--paper)"/>
+<rect width="440" height="662" fill="url(#points)"/>
+<g fill="none" stroke="var(--rule)">
+ <path d="M9 0V298 M431 0V298" opacity=".72"/>
+ <path d="M17 0V298 M423 0V298" opacity=".55"/>
+</g>
+<path class="rail" d="M28 0V662 M412 0V662"/>
+<g fill="currentColor">
+<text x="28" y="37" font-size="19" font-weight="640" class="" text-anchor="start">点餐助手评测案例</text>
+<text x="412" y="37" font-size="18" font-weight="500" class="sub" text-anchor="end">逐题对照 ↗</text>
+<text x="28" y="71" font-size="17" font-weight="450" class="sub" text-anchor="start">4 组模型，20 道题。只差 1 题，怎么选？</text>
+
+</g>
+<path d="M17 93.5H423" stroke="var(--rule)" opacity=".47"/>
+</svg>
